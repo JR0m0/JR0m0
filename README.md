@@ -16,7 +16,7 @@ I am a commercial leader with **15+ years of experience** building scalable sale
 
 ### 🎓 Executive Education & Certifications
 
-* **Executive & Academic Background:** Asian Institute of Management (MBA), Cambridge Judge Business School (*Digital Disruption: Digital Transformation Strategies*), MIT Professional Education (*Leadership and Organizational Change*), and ITESM (*Computer Technology Engineering*).
+* **Executive & Academic Background:** Asian Institute of Management (MBA), Cambridge Judge Business School (*Digital Disruption: Digital Transformation Strategies*), MIT Professional Education (*Leadership and Organizational Change*).
 * **Sales, CRM & Domain Credentials:** ServiceNow Partner Sales Specialization, monday.com CRM & Work Management, Sandler Sales Training, Certified Ethical Hacker (CEH), and cybersecurity/agile credentials.
 
 ---
