@@ -1,16 +1,35 @@
-## Hi there 👋
+### Hi, I'm Javier Romo 👋
 
-<!--
-**JR0m0/JR0m0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise B2B Sales Leader | Revenue Operations | CRM & AI Governance**
 
-Here are some ideas to get you started:
+I lead commercial strategy, enterprise client acquisition, and revenue architecture across LATAM and international markets. My focus sits at the intersection of **consultative enterprise selling**, **scalable RevOps**, and **applied AI/automation** to make commercial teams faster, more predictable, and technically fluent.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+### 🎯 Core Focus Areas
+
+* **Enterprise Revenue Leadership:** Designing GTM strategies, building high-performing sales teams, and executing complex B2B cycles across SaaS, Fintech, Cloud, and Cybersecurity.
+* **Consultative Sales Methodologies:** Operationalizing frameworks like **MEDDPICC**, **Gap Selling**, **Challenger Sale**, and **SPICED** into day-to-day CRM workflows.
+* **RevOps & CRM Architecture:** Governance, pipeline hygiene, forecasting accuracy, and workflow automation across **Salesforce**, **HubSpot**, and **monday.com CRM**.
+* **Applied AI & Sales Automation:** Using LLMs, APIs, and lightweight scripts to accelerate account research, lead enrichment, and deal preparation.
+
+---
+
+### 🛠️ Commercial & Technical Stack
+
+* **CRM & Revenue:** Salesforce, HubSpot, monday.com CRM, LinkedIn Sales Navigator, Outreach, Apollo, Lusha
+* **AI, Data & Ops:** Gemini, NotebookLM, Python (automation & data workflows), REST APIs, Markdown/Git documentation
+
+---
+
+### 📂 What you'll find here
+
+* **Sales & RevOps Playbooks:** Version-controlled discovery frameworks, objection-handling matrices, and Mutual Action Plans.
+* **Automation & Workflow Tools:** Lightweight scripts and templates for account enrichment, pipeline analysis, and pre-call briefings.
+* **ROI & Business Case Models:** Calculators and structured templates for enterprise value justification.
+
+---
+
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/) *(reemplaza con tu URL real de LinkedIn)*
+
 -->
